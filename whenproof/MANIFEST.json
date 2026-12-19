@@ -1,0 +1,82 @@
+{
+  "artifact": "code-olympics-precision-roman-20261218.tar.gz",
+  "commit_sha": "84da00fa3de71eaaee0ae76565043cbc264d76ab",
+  "files": [
+    {
+      "bytes": 19,
+      "path": ".gitignore",
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+    },
+    {
+      "bytes": 440,
+      "path": "GITLOG.txt",
+      "sha256": "033e08700898ada1c5e28a02810394be8206789e06f63e032195f5c89d8b18a8"
+    },
+    {
+      "bytes": 8723,
+      "path": "README.md",
+      "sha256": "95ef4bb12040a9be3a9a61dc29d399a75bef7a27e8c46fcd3f5f56defd010737"
+    },
+    {
+      "bytes": 7484,
+      "path": "REPORT.md",
+      "sha256": "ad08691c1c409f3b8fd23d8aca9b0e55366025f1a1bbc7a4c938b71a15a040cc"
+    },
+    {
+      "bytes": 0,
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 7552,
+      "path": "tests/test_convert_equiv.py",
+      "sha256": "dde8038fda8493b47875edb34820e10fd59afba7d9efec1657fc6fd233eca44e"
+    },
+    {
+      "bytes": 7570,
+      "path": "tests/test_hostile_cli.py",
+      "sha256": "5bacfd6b2e4b445028791c08820ab30ef0935a24dcd7b3f2cdc207d49f4d28a3"
+    },
+    {
+      "bytes": 13789,
+      "path": "tests/test_next_dst.py",
+      "sha256": "a0daa1697ac3548635288c343e1ae1eede828cb3869c5dbb29db7498be982f6b"
+    },
+    {
+      "bytes": 6383,
+      "path": "tests/test_oracle.py",
+      "sha256": "f4b37bd0d965e45dcda0e99e136ea0904f3b10fdeb65f1266670b628b192e9d1"
+    },
+    {
+      "bytes": 9340,
+      "path": "tests/test_parse.py",
+      "sha256": "b3dd9b75a880ffc7cd85513428ff82f79d88cd6a17cb8f380a460a284ccff87c"
+    },
+    {
+      "bytes": 2052,
+      "path": "tests/test_readme.py",
+      "sha256": "4450accf79c06bbe5fdf80c2309542395a2f35146a62a2274f6de2d582fa0ec3"
+    },
+    {
+      "bytes": 602,
+      "path": "whenproof/__init__.py",
+      "sha256": "71b143df75ee1391a7bc4610e8e317d88c569396749c125064a409b2a324ea71"
+    },
+    {
+      "bytes": 132,
+      "path": "whenproof/__main__.py",
+      "sha256": "e30142088868155428d5347e69e2901f01b2360f97b7c0e8732e847346598639"
+    },
+    {
+      "bytes": 9873,
+      "path": "whenproof/cli.py",
+      "sha256": "0a358b00de1f7f6155081708c92ec1975ed4fdf65b3a134928356f04fe44a24d"
+    },
+    {
+      "bytes": 49730,
+      "path": "whenproof/core.py",
+      "sha256": "00ae63ea3efdc39bd9695175aa7415440608c2b0cb28d84d521c15b62a4b2352"
+    }
+  ],
+  "job_id": "J-aacc646ed9217fd2"
+}

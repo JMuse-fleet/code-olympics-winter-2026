@@ -1,0 +1,3 @@
+84da00fa3de71eaaee0ae76565043cbc264d76ab 2026-12-18T18:11:38+00:00 2026-12-18T18:11:38+00:00 Build report with README claim map
+26a8883c25677f501df87304f71695210d3a68d2 2026-12-18T18:11:10+00:00 2026-12-18T18:11:10+00:00 Test suite (oracle, DST, conversion, hostile input, README) and README
+e42f85ec9119cbb33c27f9b66c7c11736b6b231a 2026-12-18T18:11:10+00:00 2026-12-18T18:11:10+00:00 WhenProof core: parsers, occurrence engine, conversion
